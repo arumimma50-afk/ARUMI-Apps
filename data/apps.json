@@ -1,0 +1,19 @@
+{
+  "apps": [
+    {
+      "id": "ai-animation-studio-pro",
+      "name": "AI Animation Studio Pro",
+      "tagline": "สตูดิโอสร้างแอนิเมชัน 3D บนมือถือ",
+      "description": "AI Animation Studio Pro คือแอปแก้ไขและสร้างแอนิเมชัน 3D ที่ออกแบบมาให้ใช้งานบนมือถือ พัฒนาโดย ARUMI เวอร์ชัน วันที่อัปเดต และขนาดไฟล์ที่แสดงบนเว็บไซต์ดึงจาก GitHub Release ล่าสุดโดยตรง",
+      "platform": "Android",
+      "repo": "arumimma50-afk/AI-Animation-Studio-Pro",
+      "icon": "assets/ai-animation-studio-pro.svg",
+      "features": [
+        "แก้ไขแอนิเมชัน 3D ได้บนหน้าจอมือถือ",
+        "ติดตั้งผ่านไฟล์ APK ไม่ต้องใช้บัญชีสมาชิก",
+        "อัปเดตใหม่ประกาศผ่าน GitHub Releases"
+      ],
+      "screenshots": []
+    }
+  ]
+}

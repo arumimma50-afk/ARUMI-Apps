@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>รายละเอียดแอป — ARUMI Apps</title>
+<meta name="description" content="รายละเอียด ภาพหน้าจอ ฟีเจอร์ ประวัติเวอร์ชัน และดาวน์โหลดแอปของ ARUMI">
+<meta name="theme-color" content="#03050d">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body data-page="apps">
+<header class="site"><div class="wrap bar">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36">ARUMI <span>Apps</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">เมนู</button>
+<nav class="main" id="nav" aria-label="เมนูหลัก"><a href="index.html" data-p="home">Home</a><a href="apps.html" data-p="apps">Apps</a><a href="updates.html" data-p="updates">Updates</a><a href="about.html" data-p="about">About</a></nav>
+</div></header>
+<main>
+
+<div class="wrap" id="detail">
+<div class="detail-head">
+<img id="d-icon" src="assets/logo.svg" alt="" width="112" height="112">
+<div><h1 id="d-name">กำลังโหลด…</h1><p class="lead" id="d-tag" style="margin:6px 0 12px"></p>
+<p style="margin:0 0 14px"><span class="badge" id="d-plat"></span><span class="badge" id="d-ver">—</span></p>
+<div class="cta"><a class="btn primary" href="apps.html" data-dl="1" rel="noopener">Download APK</a><a class="btn ghost" id="d-repo" href="https://github.com/arumimma50-afk" rel="noopener">ซอร์สบน GitHub</a></div></div>
+</div>
+<nav class="subnav" aria-label="ส่วนของหน้า"><a href="#about">รายละเอียด</a><a href="#shots">Screenshots</a><a href="#features">Features</a><a href="#history">Version History</a><a href="#download">Download</a></nav>
+<section class="block" id="about"><h2 class="title">รายละเอียดแอป</h2><p class="lead" id="d-desc"></p></section>
+<section class="block" id="shots"><h2 class="title">Screenshots</h2><div id="d-shots"></div></section>
+<section class="block" id="features"><h2 class="title">Features</h2><div class="glass"><ul class="list" id="d-feat"></ul></div></section>
+<section class="block" id="history"><h2 class="title">Version History</h2><div class="rel" id="d-hist"><div class="empty">กำลังโหลดประวัติเวอร์ชัน…</div></div></section>
+<section class="block" id="download"><h2 class="title">Download</h2>
+<div class="glass"><dl class="meta" id="d-meta"></dl>
+<p class="note">ติดตั้งบน Android: ดาวน์โหลดไฟล์ APK แล้วเปิดไฟล์ หากเครื่องถามให้อนุญาตการติดตั้งจากแหล่งที่ไม่รู้จัก ให้อนุญาตเฉพาะเบราว์เซอร์หรือแอปไฟล์ที่ใช้ดาวน์โหลด</p>
+<div class="row"><a class="btn primary" href="apps.html" data-dl="1" rel="noopener">Download APK</a></div></div></section>
+<dialog id="lightbox"><img alt=""></dialog>
+</div>
+
+</main>
+<footer class="site"><div class="wrap"><span>© ARUMI Apps</span><span>โฮสต์บน GitHub Pages · ไฟล์ดาวน์โหลดจาก GitHub Releases</span></div></footer>
+<script src="scripts/main.js"></script>
+</body>
+</html>
